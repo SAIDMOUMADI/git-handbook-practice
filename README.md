@@ -1,5 +1,7 @@
 # Git Handbook Practice
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308753.svg)](https://doi.org/10.5281/zenodo.25308753)
+
 A practice repository from my graduation internship on Git and GitHub. It holds the notes and files
 I made while working through the official GitHub guides: GitHub Flow, the Git Handbook, Mastering Issues
 and Mastering Markdown.
@@ -11,6 +13,7 @@ and Mastering Markdown.
 - [Contents](#contents)
 - [Contributing](#contributing)
 - [Credits](#credits)
+- [Citation](#citation)
 - [License](#license)
 
 ## Installation
@@ -54,6 +57,12 @@ Suggestions are welcome:
 
 - Author: SAID MOUMADI, Computer Science & Technology, Hubei University of Technology
 - Based on the [GitHub Guides](https://docs.github.com/en/get-started) and the [Pro Git book](https://git-scm.com/book)
+
+## Citation
+
+This repository is archived on Zenodo. Please cite it as:
+
+> Moumadi, S. (2026). *Git Handbook Practice* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25308753
 
 ## License
 
