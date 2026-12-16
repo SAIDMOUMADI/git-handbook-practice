@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "Git Handbook Practice"
+abstract: "Practice repository from a graduation internship on Git and GitHub: GitHub Flow notes, push workflow notes, a Markdown demo and project documentation."
+authors:
+  - given-names: Said
+    family-names: Moumadi
+    affiliation: "Hubei University of Technology"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/SAIDMOUMADI/git-handbook-practice"
+keywords:
+  - git
+  - github
+  - version control
+  - internship
